@@ -1,4 +1,4 @@
-## Sprint 1 Retrospective 
+### Sprint 1 Retrospective 
 
 **Que fue bien? Que debemos seguir haciendo?**
 * Los miembros del equipo confían en el trabajo de los demás, nadie está supervisando al resto
