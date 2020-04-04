@@ -24,7 +24,7 @@
 * Varios miembros del equipo expresan sentir estrés, ven afectada su vida y otras responsabilidades personales. Aun se están organizando su tiempo con el proyecto
 * Si se esta "quemando el chante" o hay bloqueos no esperar, preguntar de una vez
 
-**Que cosas nuevas que no hemos hecho antes deberíamos empezar a hacer**
+**Que cosas nuevas que no hemos hecho antes deberíamos empezar a hacer?**
 * Establecer tiempos de trabajo, cuantas horas diarias pueden colaborar, definir objetivos, tener visibilidad sobre  las tareas y fechas de entrega
 * Evitar dividir el grupo, mantener la comunicación centralizada (Whatsapp)
 * Encontrar el balance entre vida y trabajo,  evitar preocuparse dado que el acuerdo es dar flexibilidad con el tiempo  
