@@ -1,3 +1,6 @@
+### Scrum Team
+* [Retrospectives](https://github.com/ccasbre27/Birne/wiki/Sprint-Retrospective)
+
 ### Various Tasks
 * task : GUI panels
 * task details, various
