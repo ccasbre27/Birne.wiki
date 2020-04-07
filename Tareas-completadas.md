@@ -1,34 +1,19 @@
 ### Sprint 1
 * Implementar Login 
-
 * Limpieza Datos de Encuesta 
-
 * Implementar Home Page
-
 *  Documentación de la propuesta 
-
 * Documentación Tecnológica de la propuesta y recursos
-
  * Crear instancias de Productos
-
 * Crear Base de Datos
-
  * Crear esqueleto de app 
-
-
 * Crear esqueleto de proyecto de backend
-
  * Crear repositorio en GitHub para compartir el código
-
  * Crear el esqueleto del proyecto Web en React 
-
 * Crear el Slack y canales  
-
 * Diseño MVP + recursos gráficos
-
 * Diseño del ítem de cada producto
-
- * Diseño Página de Inicio 
+* Diseño Página de Inicio 
 * Implement Design of Cart Page 
 * Arreglar propiedades en los modelos
  * Grabar video de la presentación 
