@@ -6,7 +6,7 @@
 * Documentación Tecnológica de la propuesta y recursos
 * Crear instancias de Productos
 * Crear Base de Datos
- * Crear esqueleto de app 
+* Crear esqueleto de app 
 * Crear esqueleto de proyecto de backend
  * Crear repositorio en GitHub para compartir el código
  * Crear el esqueleto del proyecto Web en React 
