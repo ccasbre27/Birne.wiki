@@ -4,7 +4,7 @@
 * Implementar Home Page
 *  Documentación de la propuesta 
 * Documentación Tecnológica de la propuesta y recursos
- * Crear instancias de Productos
+* Crear instancias de Productos
 * Crear Base de Datos
  * Crear esqueleto de app 
 * Crear esqueleto de proyecto de backend
