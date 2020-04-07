@@ -19,11 +19,13 @@
 * Grabar video de la presentación 
 * Grabar video del prototipo
 * Crear View Model de Compañías
-* Agregar Mocked Data * Prototipo en Invision 
+* Agregar Mocked Data 
+* Prototipo en Invision 
 * Monetización - Lluvia de ideas en Miro 
 * Implementar el círculo en el carrito de compras, con una librería. SkiaChart 
 * Justificación de Wireframes 
 * Cambiar el nombre de los page que son tabs a XTabPage
 * Arreglar aspect fit del icono de buscar producto 
-* Implementar Text to speech * Preparar entorno de Xamarin 
+* Implementar Text to speech 
+* Preparar entorno de Xamarin 
 * Implementar speech recognition en Android
