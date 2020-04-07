@@ -5,7 +5,7 @@
 
 * Implementar Home Page
 
- * Documentación de la propuesta 
+*  Documentación de la propuesta 
 
 * Documentación Tecnológica de la propuesta y recursos
 
