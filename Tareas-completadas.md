@@ -16,7 +16,7 @@
 * Diseño Página de Inicio 
 * Implement Design of Cart Page 
 * Arreglar propiedades en los modelos
- * Grabar video de la presentación 
+* Grabar video de la presentación 
 * Grabar video del prototipo
 * Crear View Model de Compañías
  * Agregar Mocked Data * Prototipo en Invision 
