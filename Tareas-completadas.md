@@ -1,9 +1,14 @@
 ### Sprint 1
 * Implementar Login 
+
 * Limpieza Datos de Encuesta 
+
 * Implementar Home Page
+
  * Documentación de la propuesta 
+
 * Documentación Tecnológica de la propuesta y recursos
+
  * Crear instancias de Productos
 
 * Crear Base de Datos
