@@ -10,7 +10,7 @@
 * task details, various
 * task:Adding Maps
 
-### Completed Tasks
+### Tareas completadas
 * Implementar Login 
 * Limpieza Datos de Encuesta 
 * Implementar Home Page
