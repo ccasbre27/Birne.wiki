@@ -8,8 +8,8 @@
 * Crear Base de Datos
 * Crear esqueleto de app 
 * Crear esqueleto de proyecto de backend
- * Crear repositorio en GitHub para compartir el código
- * Crear el esqueleto del proyecto Web en React 
+* Crear repositorio en GitHub para compartir el código
+* Crear el esqueleto del proyecto Web en React 
 * Crear el Slack y canales  
 * Diseño MVP + recursos gráficos
 * Diseño del ítem de cada producto
