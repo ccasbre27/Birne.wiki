@@ -1,4 +1,7 @@
 ### [HOME](https://github.com/ccasbre27/Birne/wiki)
+
+[Features](https://github.com/ccasbre27/Birne/wiki/Features)
+
 ### Scrum Team
 * [Retrospectives](https://github.com/ccasbre27/Birne/wiki/Sprint-Retrospective)
 
