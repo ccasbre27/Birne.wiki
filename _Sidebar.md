@@ -1,4 +1,4 @@
-## [HOME](https://github.com/ccasbre27/Birne/wiki)
+### [HOME](https://github.com/ccasbre27/Birne/wiki)
 ### Scrum Team
 * [Retrospectives](https://github.com/ccasbre27/Birne/wiki/Sprint-Retrospective)
 
